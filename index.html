@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Crazy Valentine 😘</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff4e50, #f9d423);
+      font-family: Comic Sans MS;
+      text-align: center;
+      color: white;
+    }
+    .box {
+      background: rgba(0,0,0,0.4);
+      padding: 30px;
+      margin: 80px auto;
+      width: 90%;
+      max-width: 500px;
+      border-radius: 25px;
+    }
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box" id="screen"></div>
+
+<script>
+let step = 0;
+
+show();
+
+function show(){
+  let s = document.getElementById("screen");
+
+  if(step==0){
+    s.innerHTML = `
+    <h1>💖 Welcome My Queen 💖</h1>
+    <p>Ready for some torture? 😈</p>
+    <button onclick="step++; show()">Start</button>`;
+  }
+
+  else if(step==1){
+    s.innerHTML = `
+    <h2>Q1: How handsome is your boyfriend?</h2>
+    <button onclick="wrong()">Average</button>
+    <button onclick="wrong()">Okay okay</button>
+    <button onclick="right()">World's hottest 🔥</button>`;
+  }
+
+  else if(step==2){
+    s.innerHTML = `
+    <h2>Q2: If I disappear for 1 day, you will?</h2>
+    <button onclick="wrong()">Forget me</button>
+    <button onclick="wrong()">Party</button>
+    <button onclick="right()">Cry and call 100 times 😭</button>`;
+  }
+
+  else if(step==3){
+    s.innerHTML = `
+    <h2>Game 1 🎯</h2>
+    <p>Find the real heart</p>
+    <button onclick="wrong()">💔</button>
+    <button onclick="right()">❤️</button>
+    <button onclick="wrong()">💩</button>`;
+  }
+
+  else if(step==4){
+    s.innerHTML = `
+    <h2>Q3: Who will pay bills after marriage?</h2>
+    <button onclick="wrong()">You</button>
+    <button onclick="right()">Me obviously 😌</button>
+    <button onclick="wrong()">50/50</button>`;
+  }
+
+  else if(step==5){
+    s.innerHTML = `
+    <h2>Game 2 😂</h2>
+    <p>Click something romantic</p>
+    <button onclick="wrong()">🍺</button>
+    <button onclick="right()">🌹</button>
+    <button onclick="wrong()">👻</button>`;
+  }
+
+  else if(step==6){
+    s.innerHTML = `
+    <h2>Q4: How much do you love me?</h2>
+    <button onclick="wrong()">Little</button>
+    <button onclick="wrong()">Normal</button>
+    <button onclick="right()">Infinity ♾️</button>`;
+  }
+
+  else if(step==7){
+    s.innerHTML = `
+    <h2>Final Surprise 💝</h2>
+    <p>
+    You passed all tests 😎  
+    Means you are officially stuck with me forever 😂❤️
+    </p>
+    <button onclick="quit()">Quit</button>`;
+  }
+}
+
+function wrong(){
+  alert("Wrong answer! Try again mero cuitee kalu barshu feri try gara ta 😜");
+}
+
+function right(){
+  alert("Correct! Smart girlfriend 😘");
+  step++;
+  show();
+}
+
+function quit(){
+  alert("I love you more than myself mero kalu mero cutiee ......iheeekhaaaa  😭❤️");
+  window.close();
+}
+</script>
+
+</body>
+</html>
